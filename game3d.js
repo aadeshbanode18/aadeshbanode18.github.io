@@ -1,5 +1,5 @@
 // Real-time 3D Vice City Open World using Three.js r170 + Aadesh Banode 3D avatar
-import * as THREE from "./vendor/three.module.min.js";
+import * as THREE from "./three.module.min.js";
 import { MISSION_BEACONS, HIDDEN_PACKAGES } from "./data.js";
 import { audio } from "./audio.js";
 
